@@ -14,6 +14,10 @@ It has two parts:
 - The `/diff` command. It shows `git diff` in the two-column layout of difft,
   in a float that covers 90% of the screen.
 
+![The diff panel on the right of the maki chat](assets/panel.png)
+
+![The /diff float with the two-column layout of difft](assets/diff.png)
+
 Both show what `git diff` shows: the changes to tracked files that are not
 staged. The panel lists untracked and staged files, but the diff below the
 list does not include them.
