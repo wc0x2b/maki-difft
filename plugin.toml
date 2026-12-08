@@ -1,0 +1,5 @@
+min_maki_version = "0.7.4"
+
+[permissions]
+# maki.fn.jobstart runs git, and git runs difft.
+run = true
