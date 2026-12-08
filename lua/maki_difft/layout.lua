@@ -22,6 +22,15 @@ function M.fits(cols, width, min_chat)
   return cols - width >= min_chat
 end
 
+--- Returns the smallest terminal width at which the panel fits.
+function M.min_cols(percent, min_chat)
+  local cols = min_chat
+  while not M.fits(cols, M.panel_width(cols, percent), min_chat) do
+    cols = cols + 1
+  end
+  return cols
+end
+
 --- Parses the output of `git status --porcelain -z` into a list of
 --- `{ code, path }`. `code` is "??" for an untracked file, else the first
 --- status letter. A rename or copy keeps its new path.

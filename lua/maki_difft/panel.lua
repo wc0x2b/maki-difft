@@ -258,9 +258,8 @@ function M.register(options)
       state.toggle = shown and M.Toggle.HIDDEN or M.Toggle.AUTO
       render()
       if state.toggle == M.Toggle.AUTO and not (state.win and state.win:is_visible()) then
-        local size = maki.ui.terminal_size()
         maki.ui.flash(string.format("maki-difft: the panel needs %d terminal columns",
-          layout.panel_width(size.cols, opts.width_percent) + opts.min_chat))
+          layout.min_cols(opts.width_percent, opts.min_chat)))
       end
     end,
   })

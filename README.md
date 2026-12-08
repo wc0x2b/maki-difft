@@ -79,7 +79,7 @@ maki.setup({
 | `width_percent` | `45` | Width of the panel, in percent of the terminal width. At least 10. |
 | `min_chat` | `80` | Columns that the chat keeps. The panel hides when the chat gets fewer. At least 20. |
 
-With the defaults, the panel shows at 146 terminal columns or more.
+With the defaults, the panel shows at 144 terminal columns or more.
 
 ## When the panel updates
 

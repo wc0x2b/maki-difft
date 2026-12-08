@@ -47,6 +47,12 @@ case("the panel fits when the chat keeps min_chat columns", function()
   eq(layout.fits(151, 72, 80), false)
 end)
 
+case("min_cols is the smallest width at which the panel fits", function()
+  eq(layout.min_cols(45, 80), 144)
+  eq(layout.fits(143, layout.panel_width(143, 45), 80), false)
+  eq(layout.min_cols(10, 20), 22)
+end)
+
 -- parse_status ---------------------------------------------------------
 
 case("parse_status reads codes and paths", function()

@@ -202,7 +202,7 @@ case("/sidebar says how many columns the panel needs", function()
   fake.cols = 140
   run_tasks(fake)
   fake.commands["/sidebar"].handler({})
-  eq(fake.flashes[1], "maki-difft: the panel needs 143 terminal columns")
+  eq(fake.flashes[1], "maki-difft: the panel needs 144 terminal columns")
 end)
 
 case("the scroll keys move the panel", function()
